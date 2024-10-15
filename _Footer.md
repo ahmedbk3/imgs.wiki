@@ -1,0 +1,7 @@
+![emoji2](https://github.com/user-attachments/assets/e03d40a3-bffa-4ce2-bbb6-73cd49d707db)
+![emoji3](https://github.com/user-attachments/assets/375cbcd4-d50c-4064-847f-946a62e639cb)
+![emoji4](https://github.com/user-attachments/assets/72a6acbf-1e83-4c86-bbf5-34dbafca2772)
+![emoji5](https://github.com/user-attachments/assets/c7227b8a-f825-458c-bfca-f2e3258af93d)
+![emoji6](https://github.com/user-attachments/assets/bd85033f-a518-42f3-bf9d-20e77e5d7fe5)
+![emoji7](https://github.com/user-attachments/assets/ac4885f7-a389-4b2b-b231-5c38158f65d4)
+![emoji8](https://github.com/user-attachments/assets/603d54ab-73f9-4873-a92d-f37bafe0e0e2)
